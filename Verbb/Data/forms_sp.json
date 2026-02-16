@@ -1,0 +1,92 @@
+[
+    {
+      "id": "1",
+      "tense": "Presente",
+      "modus": "Indicativo"
+    },
+    {
+      "modus": "Indicativo",
+      "tense": "Imperfecto",
+      "id": "2"
+    },
+    {
+      "modus": "Indicativo",
+      "id": "3",
+      "tense": "Indefinido"
+    },
+    {
+      "modus": "Indicativo",
+      "id": "4",
+      "tense": "Perfecto"
+    },
+    {
+      "modus": "Indicativo",
+      "tense": "Pluscuamperfecto",
+      "id": "5"
+    },
+    {
+      "modus": "Indicativo",
+      "id": "6",
+      "tense": "Pretérito Anteriro"
+    },
+    {
+      "modus": "Indicativo",
+      "tense": "Futuro",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "modus": "Indicativo",
+      "tense": "Futuro Perfecto"
+    },
+    {
+      "id": "9",
+      "tense": "Condicional",
+      "modus": "Indicativo"
+    },
+    {
+      "id": "10",
+      "modus": "Indicativo",
+      "tense": "Condicional Compuesto"
+    },
+    {
+      "modus": "Subjuntivo",
+      "id": "11",
+      "tense": "Presente"
+    },
+    {
+      "tense": "Imperfecto",
+      "modus": "Subjuntivo",
+      "id": "12"
+    },
+    {
+      "id": "13",
+      "modus": "Subjuntivo",
+      "tense": "Perfecto"
+    },
+    {
+      "tense": "Pluscuamperfecto",
+      "modus": "Subjuntivo",
+      "id": "14"
+    },
+    {
+      "modus": "Subjuntivo",
+      "tense": "Futuro",
+      "id": "15"
+    },
+    {
+      "id": "16",
+      "tense": "Futuro Perfecto",
+      "modus": "Subjuntivo"
+    },
+    {
+      "tense": "Afirmativo",
+      "modus": "Imperativo",
+      "id": "17"
+    },
+    {
+      "id": "18",
+      "tense": "Negativo",
+      "modus": "Imperativo"
+    }
+  ]

@@ -1,0 +1,9 @@
+{
+    "p1": ["(yo)"],
+    "p2": ["(tú)"],
+    "p3": ["(él)", "(ella)"],
+    "p4": ["(nosotros)", "(nosotras)"],
+    "p5": ["(vosotros)", "(vosotras)"],
+    "p6": ["(ellos)", "(ellas)"]
+}
+
