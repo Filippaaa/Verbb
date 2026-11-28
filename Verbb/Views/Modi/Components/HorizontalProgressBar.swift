@@ -8,22 +8,21 @@ struct HorizontalProgressbar: View {
     
     var body: some View {
      
-        HStack(spacing: 10){
+        HStack(spacing: 12){
        
             Image(systemName: "xmark")
                 .foregroundColor(.middleGray)
-                .frame(maxWidth: 6, maxHeight: 6)
+                .font(.system(size: 22, weight: .semibold))
                 .onTapGesture {
                     dismiss()
                 }
           
-            //progressbar
             ZStack(alignment: .leading){
                 RoundedRectangle(cornerRadius: 10)
-                    .frame(maxWidth: 320, maxHeight: 6)
+                    .frame(maxWidth: .infinity, maxHeight: 8)
                     .foregroundColor(.lightGray)
                 RoundedRectangle(cornerRadius: 10)
-                    .frame(width: animatedProgress, height: 6)
+                    .frame(width: animatedProgress, height: 8)
                     .foregroundColor(.lilac)
                     
             }

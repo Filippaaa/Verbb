@@ -24,7 +24,7 @@ enum AnswerStatus: ShapeStyle {
     }
     
     var borderWidth: CGFloat {
-        return self == .notChecked ? 2 : 4
+        return self == .notChecked ? 3 : 4
     }
 }
 
