@@ -11,8 +11,6 @@ struct Searchbar: View {
                 .aspectRatio(contentMode: .fit)
                 .frame(height: 70)
                 .clipped()
-                
-
             
             RoundedRectangle(cornerRadius: 300)
                 .frame(width: custWidth, height: 70)
@@ -24,6 +22,7 @@ struct Searchbar: View {
                             .font(.system(size: 24))
                         
                         TextField("", text: $vm.input)
+                            .textInputAutocapitalization(.none)
                             
                         
                     }

@@ -10,6 +10,7 @@ struct Textbox: View {
     var body: some View {
 
         TextField("", text: $input)
+            .textInputAutocapitalization(.never)
             .padding()
             .background(
                 RoundedRectangle(cornerRadius: 10)
@@ -18,7 +19,6 @@ struct Textbox: View {
                     .frame(height: 70)
                     .foregroundColor(.white)
                     .cornerRadius(10)
-                    .textInputAutocapitalization(.never)
             )
             .onSubmit() {
                 onCommit?()
