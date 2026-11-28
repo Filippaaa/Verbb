@@ -18,6 +18,7 @@ struct Textbox: View {
                     .frame(height: 70)
                     .foregroundColor(.white)
                     .cornerRadius(10)
+                    .textInputAutocapitalization(.never)
             )
             .onSubmit() {
                 onCommit?()
