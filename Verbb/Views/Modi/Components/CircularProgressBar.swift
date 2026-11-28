@@ -18,14 +18,6 @@ struct CircularProgressBar: View {
     @State var progress: Double
     var updatedProgress: Double
     
-    //FIXME: Remove
-//    func calculateUpdatedProgress() -> Double {
-//        return Double(numerator/denominator)
-//    }
-//'    func doo() {
-//        print("updatedProgress: \(updatedProgress)")
-//    }'
-    
     var body: some View {
         ZStack{
             Circle()

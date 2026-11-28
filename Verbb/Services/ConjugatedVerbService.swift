@@ -6,10 +6,8 @@ class ConjugatedVerbService {
         
         let endpoint = EndpointService.constructEndpoint(for: language)
         
-        guard let url = Bundle.main.url(forResource: "Data/conjugated_verb\(endpoint)", withExtension: "json" ) else { print("--------Error: 1")
-            throw ConjugatedVerbError.url }
+        guard let url = Bundle.main.url(forResource: "Data/conjugated_verb\(endpoint)", withExtension: "json" ) else { throw ConjugatedVerbError.url }
 
-        
         do{
             let data = try Data(contentsOf: url)
             let decoder = JSONDecoder()
@@ -19,13 +17,11 @@ class ConjugatedVerbService {
                
             }
             else {
-                print("--------Error: ConjugatedVerb Decoding")
                 throw ConjugatedVerbError.conjugatedVerbNotFound
             }
             
         }
         catch{
-            print("--------Error: ConjugatedVerb url")
             throw ConjugatedVerbError.decoding(error)
         }
         

@@ -18,7 +18,9 @@ struct PrimaryButton: View {
 
 
 #Preview {
-        PrimaryButton(text: "Button", action: {
-            print("Button tapped")
-        })
+    PrimaryButton(text: "Button",
+                  action: {
+                print("Button tapped")
+            }
+    )
 }

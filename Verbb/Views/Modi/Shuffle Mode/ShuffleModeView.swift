@@ -64,15 +64,17 @@ struct ShuffleModeView: View {
                       message: Text(vm.error?.localizedDescription ?? "Try again."),
                       dismissButton: .cancel(Text("Cancel"), action: { dismiss() }))
             })
-            .fullScreenCover(isPresented: $vm.showEndOfRoundView) {
-                EndOfRoundView(
-                    actionOne: vm.playAnotherRound,
-                    totalCorrectlyAnswered: vm.verbList.count*6*vm.formList.count-vm.gameList.count-vm.falselyAnswered.count,
-                    totalNumberOfVerbs: vm.verbList.count*6*vm.formList.count,
-                    initialProgress: Double((vm.verbList.count*6*vm.formList.count-vm.gameList.count-vm.falselyAnswered.count)/10),
-                    showContinueView: $vm.showEndOfRoundView,
-                    playmode: .shuffle)
-                   
+           .fullScreenCover(isPresented: $vm.showEndOfRoundView) {
+               EndOfRoundView(
+                   actionOne: {
+                       await vm.playAnotherRound()
+                   },
+                   totalCorrectlyAnswered: vm.verbList.count * 6 * vm.formList.count - vm.gameList.count - vm.falselyAnswered.count,
+                   totalNumberOfVerbs: vm.verbList.count * 6 * vm.formList.count,
+                   initialProgress: Double(vm.verbList.count * 6 * vm.formList.count - vm.gameList.count - vm.falselyAnswered.count) / 10,
+                   showContinueView: $vm.showEndOfRoundView,
+                   playmode: .shuffle
+               )
             }
             .fullScreenCover(isPresented: $vm.showEndOfGameView) {
                 EndOfGameView(actionOne: vm.playAnotherGame, playmode: .shuffle)

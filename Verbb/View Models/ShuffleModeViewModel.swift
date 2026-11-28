@@ -1,6 +1,7 @@
 import Foundation
 import SwiftUI
 
+@MainActor
 class ShuffleModeViewModel: ObservableObject {
 
     init(selectedVerbs: [Verb], selectedForms: [Form], nativeLanguage: Language, studyLanguage: Language) {
@@ -53,7 +54,6 @@ class ShuffleModeViewModel: ObservableObject {
             pronounList = try PronounsService.fetchPronouns(for: studyLanguage)
         }
         catch{
-            print("--------Error: 2")
             self.error = AppError.pronoun
         }
     }
@@ -98,7 +98,6 @@ class ShuffleModeViewModel: ObservableObject {
                 roundList.append(element)
                 gameList.removeFirst()
             } catch {
-                print("--------Error: 3")
                 self.error = AppError.conjugatedVerb
             }
         }
@@ -108,7 +107,7 @@ class ShuffleModeViewModel: ObservableObject {
         elementsInCurrentRound = roundList.count
     
     }
-
+    
     func display() {
         input = ""
         answerStatus = .notChecked

@@ -49,12 +49,10 @@ class HomeViewModel: ObservableObject {
     
     func reset() {
         currentView = .searchVerb
-//        DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
             self.input = ""
             self.selectedVerbs = []
             self.selectedForms = []
             self.selectedP = nil
-//        }
     }
 
     //SelectVerbView
